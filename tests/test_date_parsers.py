@@ -193,6 +193,17 @@ def test_year_10000_date():
             "Mon, 26 January 2004 16:31:00 PT",
             (2004, 1, 27, 0, 31, 0, 1, 27, 0),
         ),
+        # An optional weekday should not affect the default timezone.
+        (
+            _parse_date_rfc822,
+            "Thu, 30 Apr 2015 08:57:00",
+            (2015, 4, 30, 8, 57, 0, 3, 120, 0),
+        ),
+        (
+            _parse_date_rfc822,
+            "30 Apr 2015 08:57:00",
+            (2015, 4, 30, 8, 57, 0, 3, 120, 0),
+        ),
         # Swapped month and day
         (
             _parse_date_rfc822,

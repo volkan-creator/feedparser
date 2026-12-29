@@ -17,6 +17,7 @@ bug report!
 * `Adrian Damian <https://death.andgravity.com/>`_
 * `Jason Diamond <http://injektilo.org/>`_
 * `Jakub Kuczys <https://github.com/jack1142>`_
+* `Volkan Heyistme <https://github.com/volkan-creator>`_
 * `Fazal Majid <https://majid.info/blog/>`_
 * `Kevin Marks <http://epeus.blogspot.com/>`_
 * `Tom Most <https://github.com/twm/>`_
